@@ -1,9 +1,8 @@
+= 211010 asciidoc 요약
+https://narusas.github.io/2018/03/21/Asciidoc-basic.html#images 참조사이트
 ifdef::env-github[] 
 :imagesdir: foo/ 
 endif::[]
-
-= 211010 asciidoc 요약
-https://narusas.github.io/2018/03/21/Asciidoc-basic.html#images 참조사이트
 
 
 == 내용
