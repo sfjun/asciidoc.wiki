@@ -3,6 +3,8 @@ https://narusas.github.io/2018/03/21/Asciidoc-basic.html#images 참조사이트
 2.1. 문단 (Paragraphs): 빈줄로 구분
 2.2. 줄바꿈(line break): 줄끝에 +, 문단앞[%hardbreaks]
 2.3. 경고(Admonitions): NOTE:, TIP:, IMPORTANT:, CAUTION:, WARNING:
+
+
 2.4. Text formating
 *bold* & **char**acter**s**,_italic_ & __char__acter__s__,`monospace` & ``char``acter``s``, `*_monospace bold italic phrase_*` &
 ``**__char__**``acter``**__s__**``
